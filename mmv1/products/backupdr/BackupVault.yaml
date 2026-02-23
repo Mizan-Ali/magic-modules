@@ -197,6 +197,10 @@ properties:
   - name: 'backupRetentionInheritance'
     type: Enum
     ignore_read: true
+<<<<<<< Updated upstream
+=======
+    immutable: true
+>>>>>>> Stashed changes
     is_missing_in_cai: true
     description: |
         How a backup's enforced retention end time is inherited. Default value is `INHERIT_VAULT_RETENTION` if not provided during creation.
