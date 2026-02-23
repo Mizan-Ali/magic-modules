@@ -198,6 +198,7 @@ properties:
     type: Enum
     ignore_read: true
     is_missing_in_cai: true
+    immutable: true
     description: |
         How a backup's enforced retention end time is inherited. Default value is `INHERIT_VAULT_RETENTION` if not provided during creation.
     enum_values:
